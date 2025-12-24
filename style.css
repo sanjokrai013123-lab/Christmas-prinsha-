@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(to bottom, #020111, #191621);
+  color: white;
+  font-family: Georgia, serif;
+  overflow: hidden;
+}
+
+.container {
+  height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { color: #ffb6c1; }
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.final {
+  margin-top: 20px;
+  font-style: italic;
+  color: #ffd1dc;
+}
+
+.snow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, white, transparent),
+    radial-gradient(2px 2px at 50px 80px, white, transparent),
+    radial-gradient(2px 2px at 90px 140px, white, transparent);
+  animation: snow 15s linear infinite;
+}
+
+@keyframes snow {
+  to { transform: translateY(100vh); }
+}
